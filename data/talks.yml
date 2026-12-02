@@ -42,6 +42,15 @@
   category: conference
   abstract: |-
     The graded Möbius algebra of a matroid is an algebra encoding the combinatorics of its lattice of flats. In 2016, Maeno and Numata showed that the graded Möbius algebra of a matroid is Gorenstein if and only if the matroid is modular. Joint with Jason McCullough, we show that modular matroids have Koszul graded Möbius algebras by showing that their defining ideals have a quadratic Gröbner basis, and we show that the graded Möbius algebras of nearly all affine geometries are quadratic.
+- title: Koszul graded Möbius algebras
+  date: 2026-12-02
+  venue: Algebra Seminar
+  location: University of Iowa
+  city: Iowa City, IA
+  category: seminar
+  slides: misc/slides/iowa/koszul.pdf
+  abstract: |-
+    The graded Möbius algebra of a matroid is a commutative algebra whose basis is indexed by the flats and whose Hilbert function records the Whitney numbers of the second kind. We ask when this algebra is Koszul, a homological property that also forces a positivity condition on the Hilbert series. We show that it is Koszul whenever it is Gorenstein, which includes every projective geometry, and that affine geometries can be Koszul even without a quadratic Gröbner basis in their natural coordinates. This is joint work with Jason McCullough.
 - title: What does an "optimal" grading distribution look like?
   date: 2026-11-17
   venue: CEUME Teaching Seminar
